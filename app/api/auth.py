@@ -11,7 +11,7 @@ from app.services.auth_service import AuthService
 router = APIRouter(prefix="/api/v1/auth", tags=["Authentication"])
 
 
-@router.post("/login", response_model=JwtResponse)
+@router.post("/signin", response_model=JwtResponse)
 def login(
     login_request: LoginRequest,
     db: Session = Depends(get_db)
